@@ -1,0 +1,19 @@
+[package]
+name = "dbx_vault"
+version = "0.1.0"
+description = "VolShield Directional Basket vault (UNAUDITED scaffold — not for mainnet)"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "dbx_vault"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+
+[dependencies]
+anchor-lang = "0.31.1"
+anchor-spl = { version = "0.31.1", features = ["metadata"] }

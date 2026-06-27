@@ -1,0 +1,8 @@
+/target
+**/target
+node_modules
+.env
+*-key.json
+*secret*
+.deploy-key.json
+.vault-secrets.json
